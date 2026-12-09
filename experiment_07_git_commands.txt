@@ -1,0 +1,13 @@
+# Experiment 07: Fundamental Git Operations
+
+mkdir fcs_git_work
+cd fcs_git_work
+git init
+git config user.name "Student Name"
+git config user.email "student@example.com"
+echo "# Fundamentals of Computer Science" > README.md
+git status
+git add README.md
+git commit -m "Initial commit: add README.md"
+git log
+git log --oneline

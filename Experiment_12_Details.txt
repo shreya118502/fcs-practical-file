@@ -1,0 +1,13 @@
+================================================================================
+FUNDAMENTALS OF COMPUTER SCIENCE - EXPERIMENT 12
+================================================================================
+
+EXPERIMENT NO.: 12
+TITLE         : Understanding Virtualization by Creating and Using a Virtual Machine
+
+AIM:
+To understand the concept of virtualization by creating and using a virtual machine in a virtualization environment.
+
+CONCEPT OVERVIEW:
+Using a Type-2 hypervisor (Oracle VirtualBox) to run an isolated guest OS instance with configured virtual CPU, RAM, and storage, and verifying hypervisor detection inside the guest.
+================================================================================

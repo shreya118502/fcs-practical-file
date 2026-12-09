@@ -1,0 +1,6 @@
+# Experiment 06: Memory Management Commands
+
+free -h
+free -m
+vmstat
+vmstat 1 3

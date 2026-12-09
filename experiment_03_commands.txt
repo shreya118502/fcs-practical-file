@@ -1,0 +1,11 @@
+# Experiment 03: Directory-Oriented Commands
+
+pwd
+mkdir CS_Repo
+mkdir -p -v CS_Repo/Batch1/TrackA CS_Repo/Batch1/TrackB
+cd CS_Repo/Batch1
+pwd
+ls -la
+cd ../..
+rmdir -p -v CS_Repo/Batch1/TrackA
+rmdir -p -v CS_Repo/Batch1/TrackB

@@ -1,0 +1,11 @@
+# Experiment 08: CLI Navigation, File Viewing & Help
+
+mkdir shell_practice
+cd shell_practice
+seq 1 35 > entries.txt
+head -n 5 entries.txt
+tail -n 5 entries.txt
+wc entries.txt
+wc -l entries.txt
+mkdir --help
+man wc

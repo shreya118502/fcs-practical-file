@@ -1,0 +1,7 @@
+# Experiment 13: System Performance Monitoring Commands
+
+free -h
+vmstat 1 3
+top -n 1
+htop
+iostat -xz 1 1

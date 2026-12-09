@@ -1,0 +1,13 @@
+================================================================================
+FUNDAMENTALS OF COMPUTER SCIENCE - EXPERIMENT 08
+================================================================================
+
+EXPERIMENT NO.: 8
+TITLE         : Basic Linux Command-Line Operations for File Management, Navigation, Viewing & Help
+
+AIM:
+To learn and execute basic Linux command-line operations for file management, directory navigation, file viewing, and obtaining command help through the terminal.
+
+CONCEPT OVERVIEW:
+Using command-line utilities to navigate folders, inspect partial file contents and line/word counts (head, tail, wc), and look up built-in command references with --help and man.
+================================================================================

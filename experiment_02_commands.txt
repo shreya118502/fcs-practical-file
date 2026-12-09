@@ -1,0 +1,18 @@
+# Experiment 02: Basic Commands of Linux OS
+
+ls -la
+ls -lh
+mkdir lab_sandbox
+cd lab_sandbox
+cat > draft.txt
+# (enter lines of text, press Ctrl+D)
+cat draft.txt
+cat -n draft.txt
+less draft.txt
+cp draft.txt draft_copy.txt
+mv draft_copy.txt final_draft.txt
+rm final_draft.txt draft.txt
+cd ..
+rmdir lab_sandbox
+whereis gcc
+whatis cat

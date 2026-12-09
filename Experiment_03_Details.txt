@@ -1,0 +1,13 @@
+================================================================================
+FUNDAMENTALS OF COMPUTER SCIENCE - EXPERIMENT 03
+================================================================================
+
+EXPERIMENT NO.: 3
+TITLE         : Directory-Oriented Commands in Linux (cd, pwd, mkdir, rmdir)
+
+AIM:
+Execute Directory-oriented commands: cd, pwd, mkdir, rmdir and their options
+
+CONCEPT OVERVIEW:
+Printing the current directory path with pwd, creating nested directory hierarchies at once using mkdir -p, switching directories via relative paths with cd, and pruning empty directory structures using rmdir -p.
+================================================================================

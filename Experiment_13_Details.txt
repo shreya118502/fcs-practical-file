@@ -1,0 +1,13 @@
+================================================================================
+FUNDAMENTALS OF COMPUTER SCIENCE - EXPERIMENT 13
+================================================================================
+
+EXPERIMENT NO.: 13
+TITLE         : Analyzing System Performance using top, htop, vmstat, iostat, and free
+
+AIM:
+To analyze computer system performance by monitoring CPU utilization, memory usage, disk activity, and running processes using Linux system monitoring command such As top, htop, vmstat, iostat and free
+
+CONCEPT OVERVIEW:
+Monitoring live CPU utilization, running processes, physical and swap memory usage, virtual memory paging, and disk I/O throughput using standard Linux performance tools.
+================================================================================

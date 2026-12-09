@@ -1,0 +1,7 @@
+# Experiment 11: Cloud VM Configuration & Linux Operations
+
+hostname
+ip -brief address
+systemctl status ssh
+sudo apt update
+df -h /

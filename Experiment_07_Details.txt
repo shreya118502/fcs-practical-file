@@ -1,0 +1,13 @@
+================================================================================
+FUNDAMENTALS OF COMPUTER SCIENCE - EXPERIMENT 07
+================================================================================
+
+EXPERIMENT NO.: 7
+TITLE         : Basic Concepts of Version Control & Fundamental Git Operations
+
+AIM:
+To understand the basic concepts of version control and perform fundamental Git operations such as repository creation, staging, committing, and viewing commit history.
+
+CONCEPT OVERVIEW:
+Tracking local file versions using Git: initializing a repository (git init), setting user credentials, staging changes (git add), recording commits (git commit), and reviewing status and logs (git status, git log).
+================================================================================

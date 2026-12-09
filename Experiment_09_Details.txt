@@ -1,0 +1,13 @@
+================================================================================
+FUNDAMENTALS OF COMPUTER SCIENCE - EXPERIMENT 09
+================================================================================
+
+EXPERIMENT NO.: 9
+TITLE         : Creating and Managing a GitHub Repository & Synchronizing Local and Remote Repositories
+
+AIM:
+To create and manage a GitHub repository and synchronize local and remote repositories using basic Git commands
+
+CONCEPT OVERVIEW:
+Connecting a local Git repository to a remote GitHub repository via git remote add origin, pushing local commits to the remote main branch with git push, and syncing remote updates via git pull.
+================================================================================
